@@ -1,16 +1,21 @@
 ## Howdy 👋
 
-As of 3/2026
+As of 12/2026
 
-- 🔭 I’m working on
-  - A financial algorithm with Claude
-  - A workout/food log MCP with Claude
-  - Version 4 of my One Seat Open app with Claude
-  - An iPad version of Rebound with Claude
-- 🪵 I'm building
-  - A cabinet for my woodshop
-  - A small cupboard for a bathroom
+- ⌨️ I’m developing a/an
+  - Financial trading application
+  - (One Seat Open)[https://oneseatopen.com/]
+  - (Chess Openings Trainer)[https://chessfirstmoves.com/]
+  - iPad version of (Rebound)[https://github.com/hrakaroo/rebound]
+- 🪵 I'm building a
+  - Bathroom vanity
+  - MAME console
+  - New desk 
 - 📖 I'm reading
   - Short stories in French
   - Crucial Conversations
+- 📚 I'm learning
+  - To speak French
+  - To play Chess
+  - To play the Piano
 - 😄 Pronouns: he/him
