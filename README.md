@@ -1,6 +1,4 @@
-## Howdy, I’m Joshua
-
-I’m an engineering manager who builds apps, games, and developer tools. Some of my projects start as experiments with AI coding tools.
+## Howdy
 
 ### Apps and games
 
